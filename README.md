@@ -1,4 +1,4 @@
-✈️ IndiGo Airline Database Management System (DBMS Project)
+ IndiGo Airline Database Management System (DBMS Project)
 Project Overview
 
 This project presents the database design and implementation for a real-life airline company — IndiGo.
